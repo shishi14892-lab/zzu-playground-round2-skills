@@ -19,6 +19,12 @@
 在本 Skill 根目录运行 python framework.py abstract-example.json output。来源文件 abstract-evidence.txt 须与计划同目录。验收独立层、连线类型和端点、标注可读性以及文件哈希。SVG 的原生形状、文字和箭头可编辑。按案例指定最终文件名和结果合同。
 
 
+## 复核方式
+
+终稿可使用 case_delivery.py 对照实际结构化合同，回读可编辑源文件与导出件。报告提供真实文件哈希、页数或尺寸和对象信息。所附示例用于本地回归，平台三案对照表现由官方运行评定。
+
+原文观测图与短结论可以使用单页证据面板，支持核验源文件版本、页码、裁切边界和数值条件。见 EVIDENCE_PANEL.md。
+
 ## 源码下载
 
 [下载本题 Skill 源码和示例](05-graphical-abstract-7030fff2.zip)

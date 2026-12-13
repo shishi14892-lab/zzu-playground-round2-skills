@@ -1,6 +1,6 @@
 # Playground · 郑州大学分站第二期
 
-每题有独立的 Skill 及可复跑示例。说明页下方包含对应源码 ZIP。正式案例由平台运行。
+每题提供独立的 Skill 与使用说明。复跑以实际输入为准。
 
 - [科研示意图生成与编辑](01-challenge-98e5a474.md)
 - [科研数据图表生成与编辑](02-challenge-1bd90d8a.md)
@@ -10,3 +10,5 @@
 - [学术 PPT 生成与编辑](06-ppt-6ad93034.md)
 - [学术汇报内容组织](07-challenge-20870c35.md)
 - [学术 PPT 模板与格式适配](08-ppt-710fbc72.md)
+
+- [论文转学术 PPT](https://github.com/shishi14892-lab/paper-to-slides-skill)

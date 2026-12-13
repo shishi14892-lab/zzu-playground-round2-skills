@@ -17,6 +17,10 @@
 在最终 PPTX 保存后运行 python rehearse.py plan.json final/deck.pptx review。它读取 story 审查后的逐页计划和最终文件，逐页检查标题、备注是否一致，再生成 rehearsal.md 和 rehearsal.json。按页给出起止时间、讲解、过渡和原文定位。可填写 pause_seconds 计入准备停顿。粗略口播时长只用于复读提示，正式时间应实测。
 
 
+## 复核方式
+
+终稿可使用 case_delivery.py 对照实际结构化合同，回读可编辑源文件与导出件。报告提供真实文件哈希、页数或尺寸和对象信息。所附示例用于本地回归，平台三案对照表现由官方运行评定。
+
 ## 源码下载
 
 [下载本题 Skill 源码和示例](07-challenge-20870c35.zip)
